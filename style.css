@@ -1,0 +1,112 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+main{
+    background-color: blanchedalmond;
+    height: 100dvh;
+    width: 100dvw;
+}
+nav{
+    background-color: aqua;
+    width: 50%;
+    height: 20%;
+}
+
+div{
+    background-color: aqua;
+    width: 50%;
+    height: 20%;
+    position: absolute;
+    left: 50%;
+    top: 0%;
+}
+article{
+    background-color: aliceblue;
+    width: 20%;
+    height: 60%;
+    position: absolute;
+    top: 27%;
+    left: 0%;
+    border-radius: 40%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+}
+section{
+    background-color: aliceblue;
+    width: 20%;
+    height: 60%;
+    position: absolute;
+    top: 27%;
+    left: 25%;
+    border-radius: 40%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+}
+header{
+       background-color: aliceblue;
+    width: 20%;
+    height: 60%;
+    position: absolute;
+    top: 27%;
+    left: 50%;
+    border-radius: 40%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+
+}
+footer{
+    background-color: aliceblue;
+    width: 20%;
+    height: 60%;
+    position: absolute;
+    top: 27%;
+    left: 75%;
+    border-radius: 40%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+
+}
+#rc{
+    width: 150px;
+    height: 100px;
+    position: absolute;
+    top: 4%;
+    left: 5%;
+    border-radius: 40%;
+}
+#pic{
+    width: 550px;
+    height: 200px;
+    position: absolute;
+    top: 25%;
+    left: 1%;
+}
+p{
+    position: absolute;
+    top: 25%;
+    left: 40%;
+    font-size: x-large;
+    font-weight: 300;
+}
+#extra{
+    position: absolute;
+    top: 55%;
+    left: 40%;
+
+}
+#rcc{
+    width: 550px;
+    height: 250px;
+    position: absolute;
+    top: 55%;
+    left: 1%;
+}
